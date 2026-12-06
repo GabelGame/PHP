@@ -1,0 +1,11 @@
+{
+    "name": "practice/psr4-autoload",
+    "description": "Практика 4. Автозагрузка собственных классов (PSR-4)",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/App/"
+        }
+    },
+    "require": {}
+}
